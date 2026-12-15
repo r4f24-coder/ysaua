@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Ringan Player</string>
+    <string name="pick_file">Buka file video…</string>
+    <string name="empty">Tidak ada video ditemukan.\nIzinkan akses atau pilih file manual.</string>
+    <string name="error_play">Video tidak bisa diputar</string>
+</resources>
